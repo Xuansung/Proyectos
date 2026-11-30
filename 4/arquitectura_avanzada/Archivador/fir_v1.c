@@ -36,12 +36,12 @@
  * ------------------------------------------------------------------------- */
 void fir_filtrar(const double *x, int n, const double *h, int nh, double *y)
 {
-    const int L = (nh - 1) / 2;
+    const int L = (nh - 1) >> 1;
     for (int i = 0; i < n; i++) {
         double s = 0.0;
         for (int k = 0; k < nh; k++) {
-            int j = i + L - k;
-            if (j >= 0 && j < n) s += h[k] * x[j];
+            if ((i + L - k >= 0) && (i + L - k < n)) 
+                s += h[k] * x[ i + L - k];
         }
         y[i] = s;
     }

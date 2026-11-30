@@ -38,8 +38,10 @@
 void biquad_filtrar(const double *x, int n, const double (*sos)[5], int ns, double *y)
 {
     double z[16][2];                       /* tope de 8 secciones, con margen */
-    for (int s = 0; s < ns; s++) { z[s][0] = 0.0; z[s][1] = 0.0; }
-
+    for (int s = 0; s < ns; s++) { 
+        z[s][0] = 0.0; 
+        z[s][1] = 0.0; 
+    }
     for (int i = 0; i < n; i++) {
         double v = x[i];
         for (int s = 0; s < ns; s++) {
