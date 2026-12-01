@@ -38,6 +38,7 @@ void fir_filtrar(const double *x, int n, const double *h, int nh, double *y)
 {
     const int L = (nh - 1) >> 1;
     for (int i = 0; i < n; i++) {
+        //lectura
         double s = 0.0;
         int aux_min = 0;
         int aux_max = nh;
@@ -46,8 +47,10 @@ void fir_filtrar(const double *x, int n, const double *h, int nh, double *y)
         if( i >= n-L)
             aux_min = i + L - n + 1; 
         for (int k = aux_min; k < aux_max; k++) { 
-                s += h[k] * x[i + L - k];
+            // ejecucion    
+            s += h[k] * x[i + L - k];
         }
+        //escritura
         y[i] = s;
     }
 }
