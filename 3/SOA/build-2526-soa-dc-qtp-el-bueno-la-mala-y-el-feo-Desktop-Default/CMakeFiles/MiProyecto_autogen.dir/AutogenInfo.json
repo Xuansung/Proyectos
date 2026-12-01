@@ -1,0 +1,140 @@
+{
+	"BUILD_DIR" : "/home/xuan/Escritorio/SOA/build-2526-soa-dc-qtp-el-bueno-la-mala-y-el-feo-Desktop-Default/MiProyecto_autogen",
+	"CMAKE_BINARY_DIR" : "/home/xuan/Escritorio/SOA/build-2526-soa-dc-qtp-el-bueno-la-mala-y-el-feo-Desktop-Default",
+	"CMAKE_CURRENT_BINARY_DIR" : "/home/xuan/Escritorio/SOA/build-2526-soa-dc-qtp-el-bueno-la-mala-y-el-feo-Desktop-Default",
+	"CMAKE_CURRENT_SOURCE_DIR" : "/home/xuan/Escritorio/SOA/2526-soa-dc-qtp-el-bueno-la-mala-y-el-feo",
+	"CMAKE_EXECUTABLE" : "/usr/bin/cmake",
+	"CMAKE_LIST_FILES" : 
+	[
+		"/home/xuan/Escritorio/SOA/2526-soa-dc-qtp-el-bueno-la-mala-y-el-feo/CMakeLists.txt",
+		"/home/xuan/Escritorio/SOA/build-2526-soa-dc-qtp-el-bueno-la-mala-y-el-feo-Desktop-Default/CMakeFiles/3.28.3/CMakeSystem.cmake",
+		"/usr/share/cmake-3.28/Modules/CMakeSystemSpecificInitialize.cmake",
+		"/usr/share/cmake-3.28/Modules/Platform/Linux-Initialize.cmake",
+		"/home/xuan/Escritorio/SOA/build-2526-soa-dc-qtp-el-bueno-la-mala-y-el-feo-Desktop-Default/CMakeFiles/3.28.3/CMakeCXXCompiler.cmake",
+		"/usr/share/cmake-3.28/Modules/CMakeSystemSpecificInformation.cmake",
+		"/usr/share/cmake-3.28/Modules/CMakeGenericSystem.cmake",
+		"/usr/share/cmake-3.28/Modules/CMakeInitializeConfigs.cmake",
+		"/usr/share/cmake-3.28/Modules/Platform/Linux.cmake",
+		"/usr/share/cmake-3.28/Modules/Platform/UnixPaths.cmake",
+		"/usr/share/cmake-3.28/Modules/CMakeFindCodeBlocks.cmake",
+		"/usr/share/cmake-3.28/Modules/CMakeExtraGeneratorDetermineCompilerMacrosAndIncludeDirs.cmake",
+		"/usr/share/cmake-3.28/Modules/ProcessorCount.cmake",
+		"/usr/share/cmake-3.28/Modules/CMakeCXXInformation.cmake",
+		"/usr/share/cmake-3.28/Modules/CMakeLanguageInformation.cmake",
+		"/usr/share/cmake-3.28/Modules/Compiler/GNU-CXX.cmake",
+		"/usr/share/cmake-3.28/Modules/Compiler/GNU.cmake",
+		"/usr/share/cmake-3.28/Modules/Compiler/CMakeCommonCompilerMacros.cmake",
+		"/usr/share/cmake-3.28/Modules/Platform/Linux-GNU-CXX.cmake",
+		"/usr/share/cmake-3.28/Modules/Platform/Linux-GNU.cmake",
+		"/usr/share/cmake-3.28/Modules/CMakeCommonLanguageInclude.cmake",
+		"/usr/lib/x86_64-linux-gnu/cmake/Qt5/Qt5ConfigVersion.cmake",
+		"/usr/lib/x86_64-linux-gnu/cmake/Qt5/Qt5Config.cmake",
+		"/usr/lib/x86_64-linux-gnu/cmake/Qt5/Qt5ModuleLocation.cmake",
+		"/usr/lib/x86_64-linux-gnu/cmake/Qt5Core/Qt5CoreConfigVersion.cmake",
+		"/usr/lib/x86_64-linux-gnu/cmake/Qt5Core/Qt5CoreConfig.cmake",
+		"/usr/lib/x86_64-linux-gnu/cmake/Qt5Core/Qt5CoreConfigExtras.cmake",
+		"/usr/lib/x86_64-linux-gnu/cmake/Qt5Core/Qt5CoreConfigExtrasMkspecDir.cmake",
+		"/usr/lib/x86_64-linux-gnu/cmake/Qt5Core/Qt5CoreMacros.cmake",
+		"/usr/share/cmake-3.28/Modules/CMakeParseArguments.cmake",
+		"/usr/share/cmake-3.28/Modules/FindThreads.cmake",
+		"/usr/share/cmake-3.28/Modules/CheckLibraryExists.cmake",
+		"/usr/share/cmake-3.28/Modules/CheckIncludeFileCXX.cmake",
+		"/usr/share/cmake-3.28/Modules/CheckCXXSourceCompiles.cmake",
+		"/usr/share/cmake-3.28/Modules/Internal/CheckSourceCompiles.cmake",
+		"/usr/share/cmake-3.28/Modules/FindPackageHandleStandardArgs.cmake",
+		"/usr/share/cmake-3.28/Modules/FindPackageMessage.cmake"
+	],
+	"CMAKE_SOURCE_DIR" : "/home/xuan/Escritorio/SOA/2526-soa-dc-qtp-el-bueno-la-mala-y-el-feo",
+	"DEP_FILE" : "/home/xuan/Escritorio/SOA/build-2526-soa-dc-qtp-el-bueno-la-mala-y-el-feo-Desktop-Default/MiProyecto_autogen/deps",
+	"DEP_FILE_RULE_NAME" : "MiProyecto_autogen/timestamp",
+	"HEADERS" : 
+	[
+		[
+			"/home/xuan/Escritorio/SOA/2526-soa-dc-qtp-el-bueno-la-mala-y-el-feo/functions.h",
+			"MU",
+			"EWIEGA46WW/moc_functions.cpp",
+			null
+		],
+		[
+			"/home/xuan/Escritorio/SOA/2526-soa-dc-qtp-el-bueno-la-mala-y-el-feo/statisticstask.h",
+			"MU",
+			"EWIEGA46WW/moc_statisticstask.cpp",
+			null
+		]
+	],
+	"HEADER_EXTENSIONS" : [ "h", "hh", "h++", "hm", "hpp", "hxx", "in", "txx" ],
+	"INCLUDE_DIR" : "/home/xuan/Escritorio/SOA/build-2526-soa-dc-qtp-el-bueno-la-mala-y-el-feo-Desktop-Default/MiProyecto_autogen/include",
+	"MOC_COMPILATION_FILE" : "/home/xuan/Escritorio/SOA/build-2526-soa-dc-qtp-el-bueno-la-mala-y-el-feo-Desktop-Default/MiProyecto_autogen/mocs_compilation.cpp",
+	"MOC_DEFINITIONS" : [ "QT_CORE_LIB", "QT_NO_DEBUG" ],
+	"MOC_DEPEND_FILTERS" : 
+	[
+		[
+			"Q_PLUGIN_METADATA",
+			"[\n][ \t]*Q_PLUGIN_METADATA[ \t]*\\([^\\)]*FILE[ \t]*\"([^\"]+)\""
+		]
+	],
+	"MOC_INCLUDES" : 
+	[
+		"/usr/include/x86_64-linux-gnu/qt5",
+		"/usr/include/x86_64-linux-gnu/qt5/QtCore",
+		"/usr/lib/x86_64-linux-gnu/qt5/mkspecs/linux-g++",
+		"/usr/include/c++/13",
+		"/usr/include/x86_64-linux-gnu/c++/13",
+		"/usr/include/c++/13/backward",
+		"/usr/lib/gcc/x86_64-linux-gnu/13/include",
+		"/usr/local/include",
+		"/usr/include/x86_64-linux-gnu",
+		"/usr/include"
+	],
+	"MOC_MACRO_NAMES" : [ "Q_OBJECT", "Q_GADGET", "Q_NAMESPACE", "Q_NAMESPACE_EXPORT" ],
+	"MOC_OPTIONS" : [],
+	"MOC_PATH_PREFIX" : false,
+	"MOC_PREDEFS_CMD" : 
+	[
+		"/usr/bin/g++",
+		"-std=gnu++17",
+		"-dM",
+		"-E",
+		"-c",
+		"/usr/share/cmake-3.28/Modules/CMakeCXXCompilerABI.cpp"
+	],
+	"MOC_PREDEFS_FILE" : "/home/xuan/Escritorio/SOA/build-2526-soa-dc-qtp-el-bueno-la-mala-y-el-feo-Desktop-Default/MiProyecto_autogen/moc_predefs.h",
+	"MOC_RELAXED_MODE" : false,
+	"MOC_SKIP" : [],
+	"MULTI_CONFIG" : false,
+	"PARALLEL" : 10,
+	"PARSE_CACHE_FILE" : "/home/xuan/Escritorio/SOA/build-2526-soa-dc-qtp-el-bueno-la-mala-y-el-feo-Desktop-Default/CMakeFiles/MiProyecto_autogen.dir/ParseCache.txt",
+	"QT_MOC_EXECUTABLE" : "/usr/lib/qt5/bin/moc",
+	"QT_UIC_EXECUTABLE" : "",
+	"QT_VERSION_MAJOR" : 5,
+	"QT_VERSION_MINOR" : 15,
+	"SETTINGS_FILE" : "/home/xuan/Escritorio/SOA/build-2526-soa-dc-qtp-el-bueno-la-mala-y-el-feo-Desktop-Default/CMakeFiles/MiProyecto_autogen.dir/AutogenUsed.txt",
+	"SOURCES" : 
+	[
+		[
+			"/home/xuan/Escritorio/SOA/2526-soa-dc-qtp-el-bueno-la-mala-y-el-feo/d_c.cpp",
+			"MU",
+			null
+		],
+		[
+			"/home/xuan/Escritorio/SOA/2526-soa-dc-qtp-el-bueno-la-mala-y-el-feo/functions.cpp",
+			"MU",
+			null
+		],
+		[
+			"/home/xuan/Escritorio/SOA/2526-soa-dc-qtp-el-bueno-la-mala-y-el-feo/main.cpp",
+			"MU",
+			null
+		],
+		[
+			"/home/xuan/Escritorio/SOA/2526-soa-dc-qtp-el-bueno-la-mala-y-el-feo/statisticstask.cpp",
+			"MU",
+			null
+		]
+	],
+	"UIC_OPTIONS" : [],
+	"UIC_SEARCH_PATHS" : [],
+	"UIC_SKIP" : [],
+	"UIC_UI_FILES" : [],
+	"VERBOSITY" : 0
+}

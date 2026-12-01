@@ -1,0 +1,1 @@
+/usr/bin/g++ CMakeFiles/MiProyecto.dir/MiProyecto_autogen/mocs_compilation.cpp.o CMakeFiles/MiProyecto.dir/main.cpp.o CMakeFiles/MiProyecto.dir/d_c.cpp.o CMakeFiles/MiProyecto.dir/functions.cpp.o CMakeFiles/MiProyecto.dir/statisticstask.cpp.o -o MiProyecto  /usr/lib/x86_64-linux-gnu/libQt5Core.so.5.15.13 

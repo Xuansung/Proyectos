@@ -1,0 +1,5 @@
+/home/xuan/Escritorio/SOA/build-2526-soa-dc-qtp-el-bueno-la-mala-y-el-feo-Desktop-Default/CMakeFiles/MiProyecto.dir
+/home/xuan/Escritorio/SOA/build-2526-soa-dc-qtp-el-bueno-la-mala-y-el-feo-Desktop-Default/CMakeFiles/edit_cache.dir
+/home/xuan/Escritorio/SOA/build-2526-soa-dc-qtp-el-bueno-la-mala-y-el-feo-Desktop-Default/CMakeFiles/rebuild_cache.dir
+/home/xuan/Escritorio/SOA/build-2526-soa-dc-qtp-el-bueno-la-mala-y-el-feo-Desktop-Default/CMakeFiles/MiProyecto_autogen_timestamp_deps.dir
+/home/xuan/Escritorio/SOA/build-2526-soa-dc-qtp-el-bueno-la-mala-y-el-feo-Desktop-Default/CMakeFiles/MiProyecto_autogen.dir

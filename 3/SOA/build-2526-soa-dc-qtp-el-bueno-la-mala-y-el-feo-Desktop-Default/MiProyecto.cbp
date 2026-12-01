@@ -1,0 +1,175 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CodeBlocks_project_file>
+	<FileVersion major="1" minor="6"/>
+	<Project>
+		<Option title="MiProyecto"/>
+		<Option makefile_is_custom="1"/>
+		<Option compiler="gcc"/>
+		<Option virtualFolders="CMake Files\;CMake Files\..\;CMake Files\..\..\;CMake Files\..\..\..\;CMake Files\..\..\..\..\;CMake Files\..\..\..\..\..\;CMake Files\..\..\..\..\..\usr\;CMake Files\..\..\..\..\..\usr\lib\;CMake Files\..\..\..\..\..\usr\lib\x86_64-linux-gnu\;CMake Files\..\..\..\..\..\usr\lib\x86_64-linux-gnu\cmake\;CMake Files\..\..\..\..\..\usr\lib\x86_64-linux-gnu\cmake\Qt5\;CMake Files\..\..\..\..\..\usr\lib\x86_64-linux-gnu\cmake\Qt5Core\;"/>
+		<Build>
+			<Target title="all">
+				<Option working_dir="/home/xuan/Escritorio/SOA/build-2526-soa-dc-qtp-el-bueno-la-mala-y-el-feo-Desktop-Default"/>
+				<Option type="4"/>
+				<MakeCommands>
+					<Build command="/usr/bin/gmake -j16 -f &quot;/home/xuan/Escritorio/SOA/build-2526-soa-dc-qtp-el-bueno-la-mala-y-el-feo-Desktop-Default/Makefile&quot;  VERBOSE=1 all"/>
+					<CompileFile command="/usr/bin/gmake -j16 -f &quot;/home/xuan/Escritorio/SOA/build-2526-soa-dc-qtp-el-bueno-la-mala-y-el-feo-Desktop-Default/Makefile&quot;  VERBOSE=1 &quot;$file&quot;"/>
+					<Clean command="/usr/bin/gmake -j16 -f &quot;/home/xuan/Escritorio/SOA/build-2526-soa-dc-qtp-el-bueno-la-mala-y-el-feo-Desktop-Default/Makefile&quot;  VERBOSE=1 clean"/>
+					<DistClean command="/usr/bin/gmake -j16 -f &quot;/home/xuan/Escritorio/SOA/build-2526-soa-dc-qtp-el-bueno-la-mala-y-el-feo-Desktop-Default/Makefile&quot;  VERBOSE=1 clean"/>
+				</MakeCommands>
+			</Target>
+			<Target title="MiProyecto">
+				<Option output="/home/xuan/Escritorio/SOA/build-2526-soa-dc-qtp-el-bueno-la-mala-y-el-feo-Desktop-Default/MiProyecto" prefix_auto="0" extension_auto="0"/>
+				<Option working_dir="/home/xuan/Escritorio/SOA/build-2526-soa-dc-qtp-el-bueno-la-mala-y-el-feo-Desktop-Default"/>
+				<Option object_output="./"/>
+				<Option type="1"/>
+				<Option compiler="gcc"/>
+				<Compiler>
+					<Add option="-DQT_CORE_LIB"/>
+					<Add option="-DQT_NO_DEBUG"/>
+					<Add directory="/home/xuan/Escritorio/SOA/build-2526-soa-dc-qtp-el-bueno-la-mala-y-el-feo-Desktop-Default/MiProyecto_autogen/include"/>
+					<Add directory="/usr/include/x86_64-linux-gnu/qt5"/>
+					<Add directory="/usr/include/x86_64-linux-gnu/qt5/QtCore"/>
+					<Add directory="/usr/lib/x86_64-linux-gnu/qt5/mkspecs/linux-g++"/>
+					<Add directory="/usr/include/c++/13"/>
+					<Add directory="/usr/include/x86_64-linux-gnu/c++/13"/>
+					<Add directory="/usr/include/c++/13/backward"/>
+					<Add directory="/usr/lib/gcc/x86_64-linux-gnu/13/include"/>
+					<Add directory="/usr/local/include"/>
+					<Add directory="/usr/include/x86_64-linux-gnu"/>
+					<Add directory="/usr/include"/>
+				</Compiler>
+				<MakeCommands>
+					<Build command="/usr/bin/gmake -j16 -f &quot;/home/xuan/Escritorio/SOA/build-2526-soa-dc-qtp-el-bueno-la-mala-y-el-feo-Desktop-Default/Makefile&quot;  VERBOSE=1 MiProyecto"/>
+					<CompileFile command="/usr/bin/gmake -j16 -f &quot;/home/xuan/Escritorio/SOA/build-2526-soa-dc-qtp-el-bueno-la-mala-y-el-feo-Desktop-Default/Makefile&quot;  VERBOSE=1 &quot;$file&quot;"/>
+					<Clean command="/usr/bin/gmake -j16 -f &quot;/home/xuan/Escritorio/SOA/build-2526-soa-dc-qtp-el-bueno-la-mala-y-el-feo-Desktop-Default/Makefile&quot;  VERBOSE=1 clean"/>
+					<DistClean command="/usr/bin/gmake -j16 -f &quot;/home/xuan/Escritorio/SOA/build-2526-soa-dc-qtp-el-bueno-la-mala-y-el-feo-Desktop-Default/Makefile&quot;  VERBOSE=1 clean"/>
+				</MakeCommands>
+			</Target>
+			<Target title="MiProyecto/fast">
+				<Option output="/home/xuan/Escritorio/SOA/build-2526-soa-dc-qtp-el-bueno-la-mala-y-el-feo-Desktop-Default/MiProyecto" prefix_auto="0" extension_auto="0"/>
+				<Option working_dir="/home/xuan/Escritorio/SOA/build-2526-soa-dc-qtp-el-bueno-la-mala-y-el-feo-Desktop-Default"/>
+				<Option object_output="./"/>
+				<Option type="1"/>
+				<Option compiler="gcc"/>
+				<Compiler>
+					<Add option="-DQT_CORE_LIB"/>
+					<Add option="-DQT_NO_DEBUG"/>
+					<Add directory="/home/xuan/Escritorio/SOA/build-2526-soa-dc-qtp-el-bueno-la-mala-y-el-feo-Desktop-Default/MiProyecto_autogen/include"/>
+					<Add directory="/usr/include/x86_64-linux-gnu/qt5"/>
+					<Add directory="/usr/include/x86_64-linux-gnu/qt5/QtCore"/>
+					<Add directory="/usr/lib/x86_64-linux-gnu/qt5/mkspecs/linux-g++"/>
+					<Add directory="/usr/include/c++/13"/>
+					<Add directory="/usr/include/x86_64-linux-gnu/c++/13"/>
+					<Add directory="/usr/include/c++/13/backward"/>
+					<Add directory="/usr/lib/gcc/x86_64-linux-gnu/13/include"/>
+					<Add directory="/usr/local/include"/>
+					<Add directory="/usr/include/x86_64-linux-gnu"/>
+					<Add directory="/usr/include"/>
+				</Compiler>
+				<MakeCommands>
+					<Build command="/usr/bin/gmake -j16 -f &quot;/home/xuan/Escritorio/SOA/build-2526-soa-dc-qtp-el-bueno-la-mala-y-el-feo-Desktop-Default/Makefile&quot;  VERBOSE=1 MiProyecto/fast"/>
+					<CompileFile command="/usr/bin/gmake -j16 -f &quot;/home/xuan/Escritorio/SOA/build-2526-soa-dc-qtp-el-bueno-la-mala-y-el-feo-Desktop-Default/Makefile&quot;  VERBOSE=1 &quot;$file&quot;"/>
+					<Clean command="/usr/bin/gmake -j16 -f &quot;/home/xuan/Escritorio/SOA/build-2526-soa-dc-qtp-el-bueno-la-mala-y-el-feo-Desktop-Default/Makefile&quot;  VERBOSE=1 clean"/>
+					<DistClean command="/usr/bin/gmake -j16 -f &quot;/home/xuan/Escritorio/SOA/build-2526-soa-dc-qtp-el-bueno-la-mala-y-el-feo-Desktop-Default/Makefile&quot;  VERBOSE=1 clean"/>
+				</MakeCommands>
+			</Target>
+			<Target title="edit_cache">
+				<Option working_dir="/home/xuan/Escritorio/SOA/build-2526-soa-dc-qtp-el-bueno-la-mala-y-el-feo-Desktop-Default"/>
+				<Option type="4"/>
+				<MakeCommands>
+					<Build command="/usr/bin/gmake -j16 -f &quot;/home/xuan/Escritorio/SOA/build-2526-soa-dc-qtp-el-bueno-la-mala-y-el-feo-Desktop-Default/Makefile&quot;  VERBOSE=1 edit_cache"/>
+					<CompileFile command="/usr/bin/gmake -j16 -f &quot;/home/xuan/Escritorio/SOA/build-2526-soa-dc-qtp-el-bueno-la-mala-y-el-feo-Desktop-Default/Makefile&quot;  VERBOSE=1 &quot;$file&quot;"/>
+					<Clean command="/usr/bin/gmake -j16 -f &quot;/home/xuan/Escritorio/SOA/build-2526-soa-dc-qtp-el-bueno-la-mala-y-el-feo-Desktop-Default/Makefile&quot;  VERBOSE=1 clean"/>
+					<DistClean command="/usr/bin/gmake -j16 -f &quot;/home/xuan/Escritorio/SOA/build-2526-soa-dc-qtp-el-bueno-la-mala-y-el-feo-Desktop-Default/Makefile&quot;  VERBOSE=1 clean"/>
+				</MakeCommands>
+			</Target>
+			<Target title="rebuild_cache">
+				<Option working_dir="/home/xuan/Escritorio/SOA/build-2526-soa-dc-qtp-el-bueno-la-mala-y-el-feo-Desktop-Default"/>
+				<Option type="4"/>
+				<MakeCommands>
+					<Build command="/usr/bin/gmake -j16 -f &quot;/home/xuan/Escritorio/SOA/build-2526-soa-dc-qtp-el-bueno-la-mala-y-el-feo-Desktop-Default/Makefile&quot;  VERBOSE=1 rebuild_cache"/>
+					<CompileFile command="/usr/bin/gmake -j16 -f &quot;/home/xuan/Escritorio/SOA/build-2526-soa-dc-qtp-el-bueno-la-mala-y-el-feo-Desktop-Default/Makefile&quot;  VERBOSE=1 &quot;$file&quot;"/>
+					<Clean command="/usr/bin/gmake -j16 -f &quot;/home/xuan/Escritorio/SOA/build-2526-soa-dc-qtp-el-bueno-la-mala-y-el-feo-Desktop-Default/Makefile&quot;  VERBOSE=1 clean"/>
+					<DistClean command="/usr/bin/gmake -j16 -f &quot;/home/xuan/Escritorio/SOA/build-2526-soa-dc-qtp-el-bueno-la-mala-y-el-feo-Desktop-Default/Makefile&quot;  VERBOSE=1 clean"/>
+				</MakeCommands>
+			</Target>
+			<Target title="MiProyecto_autogen_timestamp_deps">
+				<Option working_dir="/home/xuan/Escritorio/SOA/build-2526-soa-dc-qtp-el-bueno-la-mala-y-el-feo-Desktop-Default"/>
+				<Option type="4"/>
+				<MakeCommands>
+					<Build command="/usr/bin/gmake -j16 -f &quot;/home/xuan/Escritorio/SOA/build-2526-soa-dc-qtp-el-bueno-la-mala-y-el-feo-Desktop-Default/Makefile&quot;  VERBOSE=1 MiProyecto_autogen_timestamp_deps"/>
+					<CompileFile command="/usr/bin/gmake -j16 -f &quot;/home/xuan/Escritorio/SOA/build-2526-soa-dc-qtp-el-bueno-la-mala-y-el-feo-Desktop-Default/Makefile&quot;  VERBOSE=1 &quot;$file&quot;"/>
+					<Clean command="/usr/bin/gmake -j16 -f &quot;/home/xuan/Escritorio/SOA/build-2526-soa-dc-qtp-el-bueno-la-mala-y-el-feo-Desktop-Default/Makefile&quot;  VERBOSE=1 clean"/>
+					<DistClean command="/usr/bin/gmake -j16 -f &quot;/home/xuan/Escritorio/SOA/build-2526-soa-dc-qtp-el-bueno-la-mala-y-el-feo-Desktop-Default/Makefile&quot;  VERBOSE=1 clean"/>
+				</MakeCommands>
+			</Target>
+			<Target title="MiProyecto_autogen">
+				<Option working_dir="/home/xuan/Escritorio/SOA/build-2526-soa-dc-qtp-el-bueno-la-mala-y-el-feo-Desktop-Default"/>
+				<Option type="4"/>
+				<MakeCommands>
+					<Build command="/usr/bin/gmake -j16 -f &quot;/home/xuan/Escritorio/SOA/build-2526-soa-dc-qtp-el-bueno-la-mala-y-el-feo-Desktop-Default/Makefile&quot;  VERBOSE=1 MiProyecto_autogen"/>
+					<CompileFile command="/usr/bin/gmake -j16 -f &quot;/home/xuan/Escritorio/SOA/build-2526-soa-dc-qtp-el-bueno-la-mala-y-el-feo-Desktop-Default/Makefile&quot;  VERBOSE=1 &quot;$file&quot;"/>
+					<Clean command="/usr/bin/gmake -j16 -f &quot;/home/xuan/Escritorio/SOA/build-2526-soa-dc-qtp-el-bueno-la-mala-y-el-feo-Desktop-Default/Makefile&quot;  VERBOSE=1 clean"/>
+					<DistClean command="/usr/bin/gmake -j16 -f &quot;/home/xuan/Escritorio/SOA/build-2526-soa-dc-qtp-el-bueno-la-mala-y-el-feo-Desktop-Default/Makefile&quot;  VERBOSE=1 clean"/>
+				</MakeCommands>
+			</Target>
+		</Build>
+		<Unit filename="/home/xuan/Escritorio/SOA/2526-soa-dc-qtp-el-bueno-la-mala-y-el-feo/README.md">
+			<Option target="MiProyecto"/>
+		</Unit>
+		<Unit filename="/home/xuan/Escritorio/SOA/2526-soa-dc-qtp-el-bueno-la-mala-y-el-feo/d_c.cpp">
+			<Option target="MiProyecto"/>
+		</Unit>
+		<Unit filename="/home/xuan/Escritorio/SOA/2526-soa-dc-qtp-el-bueno-la-mala-y-el-feo/functions.cpp">
+			<Option target="MiProyecto"/>
+		</Unit>
+		<Unit filename="/home/xuan/Escritorio/SOA/2526-soa-dc-qtp-el-bueno-la-mala-y-el-feo/functions.h">
+			<Option target="MiProyecto"/>
+		</Unit>
+		<Unit filename="/home/xuan/Escritorio/SOA/2526-soa-dc-qtp-el-bueno-la-mala-y-el-feo/main.cpp">
+			<Option target="MiProyecto"/>
+		</Unit>
+		<Unit filename="/home/xuan/Escritorio/SOA/2526-soa-dc-qtp-el-bueno-la-mala-y-el-feo/statisticstask.cpp">
+			<Option target="MiProyecto"/>
+		</Unit>
+		<Unit filename="/home/xuan/Escritorio/SOA/2526-soa-dc-qtp-el-bueno-la-mala-y-el-feo/statisticstask.h">
+			<Option target="MiProyecto"/>
+		</Unit>
+		<Unit filename="/home/xuan/Escritorio/SOA/build-2526-soa-dc-qtp-el-bueno-la-mala-y-el-feo-Desktop-Default/MiProyecto_autogen/mocs_compilation.cpp">
+			<Option target="MiProyecto"/>
+		</Unit>
+		<Unit filename="/home/xuan/Escritorio/SOA/build-2526-soa-dc-qtp-el-bueno-la-mala-y-el-feo-Desktop-Default/MiProyecto_autogen/timestamp">
+			<Option target="MiProyecto"/>
+		</Unit>
+		<Unit filename="/home/xuan/Escritorio/SOA/build-2526-soa-dc-qtp-el-bueno-la-mala-y-el-feo-Desktop-Default/MiProyecto_autogen/timestamp.rule">
+			<Option target="MiProyecto"/>
+		</Unit>
+		<Unit filename="/home/xuan/Escritorio/SOA/2526-soa-dc-qtp-el-bueno-la-mala-y-el-feo/CMakeLists.txt">
+			<Option virtualFolder="CMake Files\"/>
+		</Unit>
+		<Unit filename="/home/xuan/Escritorio/SOA/2526-soa-dc-qtp-el-bueno-la-mala-y-el-feo/../../../../../usr/lib/x86_64-linux-gnu/cmake/Qt5/Qt5Config.cmake">
+			<Option virtualFolder="CMake Files\..\..\..\..\..\usr\lib\x86_64-linux-gnu\cmake\Qt5\"/>
+		</Unit>
+		<Unit filename="/home/xuan/Escritorio/SOA/2526-soa-dc-qtp-el-bueno-la-mala-y-el-feo/../../../../../usr/lib/x86_64-linux-gnu/cmake/Qt5/Qt5ConfigVersion.cmake">
+			<Option virtualFolder="CMake Files\..\..\..\..\..\usr\lib\x86_64-linux-gnu\cmake\Qt5\"/>
+		</Unit>
+		<Unit filename="/home/xuan/Escritorio/SOA/2526-soa-dc-qtp-el-bueno-la-mala-y-el-feo/../../../../../usr/lib/x86_64-linux-gnu/cmake/Qt5/Qt5ModuleLocation.cmake">
+			<Option virtualFolder="CMake Files\..\..\..\..\..\usr\lib\x86_64-linux-gnu\cmake\Qt5\"/>
+		</Unit>
+		<Unit filename="/home/xuan/Escritorio/SOA/2526-soa-dc-qtp-el-bueno-la-mala-y-el-feo/../../../../../usr/lib/x86_64-linux-gnu/cmake/Qt5Core/Qt5CoreConfig.cmake">
+			<Option virtualFolder="CMake Files\..\..\..\..\..\usr\lib\x86_64-linux-gnu\cmake\Qt5Core\"/>
+		</Unit>
+		<Unit filename="/home/xuan/Escritorio/SOA/2526-soa-dc-qtp-el-bueno-la-mala-y-el-feo/../../../../../usr/lib/x86_64-linux-gnu/cmake/Qt5Core/Qt5CoreConfigExtras.cmake">
+			<Option virtualFolder="CMake Files\..\..\..\..\..\usr\lib\x86_64-linux-gnu\cmake\Qt5Core\"/>
+		</Unit>
+		<Unit filename="/home/xuan/Escritorio/SOA/2526-soa-dc-qtp-el-bueno-la-mala-y-el-feo/../../../../../usr/lib/x86_64-linux-gnu/cmake/Qt5Core/Qt5CoreConfigExtrasMkspecDir.cmake">
+			<Option virtualFolder="CMake Files\..\..\..\..\..\usr\lib\x86_64-linux-gnu\cmake\Qt5Core\"/>
+		</Unit>
+		<Unit filename="/home/xuan/Escritorio/SOA/2526-soa-dc-qtp-el-bueno-la-mala-y-el-feo/../../../../../usr/lib/x86_64-linux-gnu/cmake/Qt5Core/Qt5CoreConfigVersion.cmake">
+			<Option virtualFolder="CMake Files\..\..\..\..\..\usr\lib\x86_64-linux-gnu\cmake\Qt5Core\"/>
+		</Unit>
+		<Unit filename="/home/xuan/Escritorio/SOA/2526-soa-dc-qtp-el-bueno-la-mala-y-el-feo/../../../../../usr/lib/x86_64-linux-gnu/cmake/Qt5Core/Qt5CoreMacros.cmake">
+			<Option virtualFolder="CMake Files\..\..\..\..\..\usr\lib\x86_64-linux-gnu\cmake\Qt5Core\"/>
+		</Unit>
+	</Project>
+</CodeBlocks_project_file>

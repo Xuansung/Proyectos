@@ -1,0 +1,10 @@
+Minimum execution time for Divide & Conquer with depth  1 :  747  ms and  245688  ns
+Minimum execution time for Divide & Conquer with depth  2 :  276  ms and  275498  ns
+Minimum execution time for Divide & Conquer with depth  3 :  269  ms and  249580  ns
+Minimum execution time for Divide & Conquer with depth  4 :  187  ms and  666006  ns
+Minimum execution time for Divide & Conquer with depth  5 :  166  ms and  536499  ns
+Minimum execution time for Divide & Conquer with depth  6 :  168  ms and  894464  ns
+Minimum execution time for Divide & Conquer with depth  7 :  131  ms and  897065  ns
+Minimum execution time for Divide & Conquer with depth  8 :  184  ms and  106078  ns
+Minimum execution time for Divide & Conquer with depth  9 :  126  ms and  97652  ns
+Minimum execution time for Divide & Conquer with depth  10 :  189  ms and  641066  ns
