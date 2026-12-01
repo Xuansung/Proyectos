@@ -1,0 +1,9 @@
+/home/xuan/Escritorio/SOA/2324-soa-proyecto-sincronizaci-n-lector-escritor-alba-y-xuan/CMakeFiles/lector_escritor_base.dir
+/home/xuan/Escritorio/SOA/2324-soa-proyecto-sincronizaci-n-lector-escritor-alba-y-xuan/CMakeFiles/edit_cache.dir
+/home/xuan/Escritorio/SOA/2324-soa-proyecto-sincronizaci-n-lector-escritor-alba-y-xuan/CMakeFiles/rebuild_cache.dir
+/home/xuan/Escritorio/SOA/2324-soa-proyecto-sincronizaci-n-lector-escritor-alba-y-xuan/CMakeFiles/list_install_components.dir
+/home/xuan/Escritorio/SOA/2324-soa-proyecto-sincronizaci-n-lector-escritor-alba-y-xuan/CMakeFiles/install.dir
+/home/xuan/Escritorio/SOA/2324-soa-proyecto-sincronizaci-n-lector-escritor-alba-y-xuan/CMakeFiles/install/local.dir
+/home/xuan/Escritorio/SOA/2324-soa-proyecto-sincronizaci-n-lector-escritor-alba-y-xuan/CMakeFiles/install/strip.dir
+/home/xuan/Escritorio/SOA/2324-soa-proyecto-sincronizaci-n-lector-escritor-alba-y-xuan/CMakeFiles/lector_escritor_base_autogen_timestamp_deps.dir
+/home/xuan/Escritorio/SOA/2324-soa-proyecto-sincronizaci-n-lector-escritor-alba-y-xuan/CMakeFiles/lector_escritor_base_autogen.dir

@@ -1,0 +1,7 @@
+<!DOCTYPE RCC><RCC version="1.0">
+<qresource prefix="/">
+    <file>icons/run.png</file>
+    <file>icons/save.png</file>
+    <file>icons/color.png</file>
+</qresource>
+</RCC>

@@ -1,0 +1,44 @@
+# --- Archivos de compilación (C++ / CMake) ---
+build/
+build-*/
+CMakeFiles/
+CMakeCache.txt
+cmake_install.cmake
+Makefile
+*.a
+*.o
+*.so
+*.exe
+*.dll
+
+# --- Archivos específicos de Qt Creator (Configuración de usuario) ---
+*.pro.user
+*.pro.user.*
+*.pyui
+*.qmlc
+*.jsc
+.qmake.stash
+
+# --- Salidas de compilación de Qt (MOC, UI, RCC) ---
+# Se generan automáticamente, no deben estar en Git
+moc_*.cpp
+ui_*.h
+qrc_*.cpp
+
+# --- Archivos de Base de Datos locales ---
+# Si usas SQLite para pruebas locales
+*.sqlite
+*.db
+
+# --- Archivos del Sistema / IDEs adicionales ---
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+*.swp
+*~
+
+# --- Herramientas de análisis (Valgrind/GDB) ---
+vgcore.*
+.gdb_history
+.qtcreator/

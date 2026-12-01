@@ -1,0 +1,4 @@
+# Hashes of file build rules.
+3c2e0043c469798ae90f40d888af74e5 CMakeFiles/lector_escritor_base_autogen
+3c2e0043c469798ae90f40d888af74e5 CMakeFiles/lector_escritor_base_autogen_timestamp_deps
+a03881f65d25ef2f58ce5ce5212fb83d lector_escritor_base_autogen/timestamp

@@ -1,0 +1,164 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ui version="4.0">
+ <class>Client</class>
+ <widget class="QDialog" name="Client">
+  <property name="geometry">
+   <rect>
+    <x>0</x>
+    <y>0</y>
+    <width>1100</width>
+    <height>950</height>
+   </rect>
+  </property>
+  <property name="windowTitle">
+   <string>Real-Time Scheduler Simulator</string>
+  </property>
+  <layout class="QVBoxLayout" name="mainLayout">
+   
+   <item>
+    <widget class="QGroupBox" name="groupConnection">
+     <property name="title"><string>Server Connection</string></property>
+     <layout class="QHBoxLayout" name="connHLayout">
+      <item><widget class="QLabel" name="lIp"><property name="text"><string>IP:</string></property></widget></item>
+      <item><widget class="QComboBox" name="hostCombo"><property name="editable"><bool>true</bool></property></widget></item>
+      <item><widget class="QLabel" name="lPort"><property name="text"><string>Port:</string></property></widget></item>
+      <item><widget class="QLineEdit" name="portLineEdit"><property name="text"><string>4242</string></property></widget></item>
+      <item><widget class="QPushButton" name="connectButton"><property name="text"><string>Connect</string></property></widget></item>
+      <item><spacer name="horizontalSpacer"><property name="orientation"><enum>Qt::Horizontal</enum></property></spacer></item>
+      <item><widget class="QLabel" name="statusLabel"><property name="text"><string>Status: Disconnected</string></property></widget></item>
+     </layout>
+    </widget>
+   </item>
+
+   <item>
+    <widget class="QTabWidget" name="tabWidget">
+     <property name="currentIndex"><number>0</number></property>
+
+     <widget class="QWidget" name="tabSim">
+      <attribute name="title"><string>Simulation Builder</string></attribute>
+      <layout class="QVBoxLayout" name="vLayoutSim">
+       <item>
+        <widget class="QGroupBox" name="groupTasks">
+         <property name="title"><string>Task Configuration</string></property>
+         <layout class="QHBoxLayout" name="hLayoutTasks">
+          <item>
+           <layout class="QFormLayout" name="formTask">
+            <item row="0" column="0"><widget class="QLabel" name="l1"><property name="text"><string>ID:</string></property></widget></item>
+            <item row="0" column="1"><widget class="QSpinBox" name="spinTaskId"><property name="minimum"><number>1</number></property></widget></item>
+            <item row="1" column="0"><widget class="QLabel" name="l2"><property name="text"><string>Period (T):</string></property></widget></item>
+            <item row="1" column="1"><widget class="QSpinBox" name="spinPeriod"><property name="minimum"><number>1</number></property><property name="maximum"><number>9999</number></property></widget></item>
+            <item row="2" column="0"><widget class="QLabel" name="l3"><property name="text"><string>Capacity (C):</string></property></widget></item>
+            <item row="2" column="1"><widget class="QSpinBox" name="spinCapacity"><property name="minimum"><number>1</number></property><property name="maximum"><number>9999</number></property></widget></item>
+            <item row="3" column="0"><widget class="QLabel" name="l4"><property name="text"><string>Deadline (D):</string></property></widget></item>
+            <item row="3" column="1"><widget class="QSpinBox" name="spinDeadline"><property name="minimum"><number>1</number></property><property name="maximum"><number>9999</number></property></widget></item>
+            <item row="4" column="0" colspan="2"><widget class="QPushButton" name="btnAddLocalTask"><property name="text"><string>Add Task</string></property></widget></item>
+            <item row="5" column="0" colspan="2"><widget class="QPushButton" name="btnClearTasks"><property name="text"><string>Clear All Tasks</string></property></widget></item>
+           </layout>
+          </item>
+          <item><widget class="QListWidget" name="localTaskListWidget"/></item>
+         </layout>
+        </widget>
+       </item>
+
+       <item>
+        <widget class="QCustomPlot" name="customPlot" native="true">
+         <property name="minimumSize"><size><width>0</width><height>350</height></size></property>
+        </widget>
+       </item>
+
+       <item>
+        <layout class="QHBoxLayout" name="hLayoutControls">
+         <item>
+          <widget class="QComboBox" name="comboAlgorithm">
+           <item><property name="text"><string>Rate Monotonic</string></property></item>
+           <item><property name="text"><string>Earliest Deadline First</string></property></item>
+           <item><property name="text"><string>Least Laxity First</string></property></item>
+           <item><property name="text"><string>Deadline Monotonic</string></property></item>
+          </widget>
+         </item>
+         <item><widget class="QPushButton" name="btnBeginSimulation"><property name="text"><string>RUN</string></property></widget></item>
+         <item><widget class="QPushButton" name="btnChangeColors"><property name="text"><string>Color</string></property></widget></item>
+         <item><widget class="QPushButton" name="btnSaveSimulation"><property name="text"><string>SAVE TO SERVER</string></property></widget></item>
+         <item><widget class="Line" name="line_v"><property name="orientation"><enum>Qt::Vertical</enum></property></widget></item>
+         <item><widget class="QLabel" name="l5"><property name="text"><string>X-Range:</string></property></widget></item>
+         <item><widget class="QSpinBox" name="spinX"><property name="maximum"><number>9999</number></property><property name="value"><number>100</number></property></widget></item>
+         <item><widget class="QLabel" name="l6"><property name="text"><string>Hide ID:</string></property></widget></item>
+         <item><widget class="QSpinBox" name="spinHideTask">
+          <property name="minimum"><number>-1</number></property>
+          <property name="value"><number>-1</number></property>
+          <property name="specialValueText"><string>None</string></property>
+         </widget></item>
+        </layout>
+       </item>
+      </layout>
+     </widget>
+
+     <widget class="QWidget" name="tabHistory">
+      <attribute name="title"><string>Simulation History</string></attribute>
+      <layout class="QVBoxLayout" name="vLayoutHistory">
+       <item>
+        <widget class="QGroupBox" name="groupFilters">
+         <property name="title"><string>Filters</string></property>
+         <layout class="QHBoxLayout" name="hLayoutFilters">
+          <item>
+           <widget class="QCheckBox" name="checkFilterDate">
+            <property name="text"><string>Filter by Date:</string></property>
+            <property name="checked"><bool>false</bool></property>
+           </widget>
+          </item>
+          <item>
+           <widget class="QDateEdit" name="filterDateEdit">
+            <property name="enabled"><bool>false</bool></property>
+            <property name="calendarPopup"><bool>true</bool></property>
+           </widget>
+          </item>
+          <item><widget class="QLabel" name="l8"><property name="text"><string>Min Tasks:</string></property></widget></item>
+          <item><widget class="QSpinBox" name="filterTaskSpinBox"/></item>
+          <item><widget class="QPushButton" name="btnRefreshList"><property name="text"><string>Apply Filters</string></property></widget></item>
+          <item><widget class="QPushButton" name="btnClearFilters"><property name="text"><string>Show All / Reset</string></property></widget></item>
+         </layout>
+        </widget>
+       </item>
+
+       <item><widget class="QListWidget" name="simulationListWidget"/></item>
+
+       <item>
+        <layout class="QHBoxLayout" name="hLayoutHistoryButtons">
+         <item>
+          <widget class="QPushButton" name="selectedSimulationButton">
+           <property name="text"><string>Download &amp; View Image</string></property>
+          </widget>
+         </item>
+         <item>
+          <widget class="QPushButton" name="btnDeleteSimulation">
+           <property name="text"><string>Delete Selected</string></property>
+           <property name="styleSheet"><string>color: white; background-color: #d9534f; font-weight: bold;</string></property>
+          </widget>
+         </item>
+        </layout>
+       </item>
+
+       <item>
+        <widget class="QLabel" name="labelImagenServidor">
+         <property name="minimumSize"><size><width>0</width><height>300</height></size></property>
+         <property name="text"><string>No image loaded</string></property>
+         <property name="alignment"><set>Qt::AlignCenter</set></property>
+         <property name="styleSheet"><string>border: 2px dashed #ccc; background: #eee;</string></property>
+        </widget>
+       </item>
+      </layout>
+     </widget>
+    </widget>
+   </item>
+  </layout>
+ </widget>
+ <customwidgets>
+  <customwidget>
+   <class>QCustomPlot</class>
+   <extends>QWidget</extends>
+   <header>qcustomplot.h</header>
+  </customwidget>
+ </customwidgets>
+ <resources/>
+ <connections/>
+</ui>

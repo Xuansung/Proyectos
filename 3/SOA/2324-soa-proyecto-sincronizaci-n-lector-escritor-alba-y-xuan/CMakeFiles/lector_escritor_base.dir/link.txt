@@ -1,0 +1,1 @@
+/usr/bin/c++ CMakeFiles/lector_escritor_base.dir/lector_escritor_base_autogen/mocs_compilation.cpp.o CMakeFiles/lector_escritor_base.dir/main.cpp.o CMakeFiles/lector_escritor_base.dir/buffer.cpp.o CMakeFiles/lector_escritor_base.dir/reader.cpp.o CMakeFiles/lector_escritor_base.dir/writer.cpp.o -o lector_escritor_base  /usr/lib/x86_64-linux-gnu/libQt6Core.so.6.4.2 
